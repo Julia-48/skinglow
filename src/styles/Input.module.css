@@ -1,0 +1,96 @@
+.inputGroup {
+  margin-bottom: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.required {
+  color: var(--error);
+  margin-left: 2px;
+}
+
+.input {
+  padding: var(--spacing-md);
+  border: 2px solid var(--gray-medium);
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  transition: all 0.3s ease;
+  background-color: var(--white);
+  min-height: 48px;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(212, 165, 212, 0.1);
+}
+
+.input::placeholder {
+  color: var(--gray-dark);
+}
+
+.input.error {
+  border-color: var(--error);
+  background-color: rgba(229, 115, 115, 0.05);
+}
+
+.input.error:focus {
+  box-shadow: 0 0 0 3px rgba(229, 115, 115, 0.1);
+}
+
+.errorMessage {
+  margin-top: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  color: var(--error);
+}
+
+/* Mobile-first responsive styles */
+@media (max-width: 480px) {
+  .inputGroup {
+    margin-bottom: var(--spacing-md);
+  }
+
+  .label {
+    margin-bottom: var(--spacing-sm);
+    font-size: 0.875rem;
+  }
+
+  .input {
+    padding: var(--spacing-md);
+    font-size: 1rem;
+    min-height: 44px;
+  }
+
+  .errorMessage {
+    font-size: 0.8125rem;
+    margin-top: var(--spacing-sm);
+  }
+}
+
+@media (min-width: 481px) and (max-width: 1024px) {
+  .inputGroup {
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .input {
+    padding: var(--spacing-md);
+    min-height: 48px;
+  }
+}
+
+/* Touch device adjustments */
+@media (hover: none) {
+  .input:focus {
+    border-color: var(--primary);
+  }
+}

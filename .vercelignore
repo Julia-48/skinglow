@@ -1,0 +1,49 @@
+# Documentação (não necessária no servidor)
+*.md
+README*
+CHANGELOG*
+COMPONENTS_GUIDE*
+DEPLOYMENT_GUIDE*
+DEVELOPMENT_GUIDE*
+FILE_INDEX*
+FINAL_SUMMARY*
+IMPLEMENTATION_COMPLETE*
+PROJECT_SUMMARY*
+QUICKSTART*
+START_HERE*
+SKINGLOW_README*
+
+# Arquivos de teste
+src/__tests__
+*.test.*
+*.spec.*
+.vitest*
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+.cache
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Build local
+node_modules
+.next
+dist
+build

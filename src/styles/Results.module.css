@@ -1,0 +1,458 @@
+.results {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5e6e3 0%, #e8d5c4 100%);
+  padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, var(--primary), var(--soft-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: var(--spacing-md);
+}
+
+.header p {
+  font-size: var(--font-size-lg);
+  color: var(--gray-dark);
+}
+
+/* Skin Type */
+.skinTypeSection {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.skinTypeCard {
+  text-align: center;
+  padding: var(--spacing-lg);
+}
+
+.emoji {
+  font-size: 80px;
+  display: block;
+  margin-bottom: var(--spacing-md);
+}
+
+.skinTypeCard h2 {
+  font-size: 1.75rem;
+  color: var(--primary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.concerns {
+  margin-top: var(--spacing-lg);
+}
+
+.concerns p {
+  font-size: var(--font-size-base);
+  margin-bottom: var(--spacing-md);
+}
+
+.concernsList {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.concernBadge {
+  background: linear-gradient(135deg, var(--soft-purple), var(--light-pink));
+  color: var(--white);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+/* Routine Sections */
+.routineSection {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.routineTitle {
+  font-size: 1.75rem;
+  color: var(--text);
+  margin-bottom: var(--spacing-xl);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.step {
+  position: relative;
+  padding: var(--spacing-lg);
+  text-align: center;
+  background: linear-gradient(135deg, var(--gray-light) 0%, var(--white) 100%);
+}
+
+.stepNumber {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--primary), var(--soft-purple));
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  box-shadow: var(--shadow-md);
+}
+
+.step h3 {
+  color: var(--primary);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.1rem;
+}
+
+.step p {
+  font-size: var(--font-size-sm);
+  color: var(--text);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.6;
+}
+
+.stepTip {
+  background-color: var(--light-pink);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  color: var(--text);
+  margin-top: var(--spacing-md);
+}
+
+.tipsBox {
+  background: linear-gradient(135deg, var(--light-pink) 0%, var(--soft-green) 100%);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.tipsBox h4 {
+  color: var(--text);
+  margin-bottom: var(--spacing-md);
+}
+
+.tipsBox ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tipsBox li {
+  padding: var(--spacing-sm) 0;
+  padding-left: var(--spacing-md);
+  position: relative;
+  color: var(--text);
+  font-size: var(--font-size-sm);
+}
+
+.tipsBox li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+  color: var(--success);
+}
+
+/* Advice Section */
+.adviceSection {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.adviceSection h2 {
+  font-size: 1.75rem;
+  margin-bottom: var(--spacing-xl);
+  text-align: center;
+}
+
+.adviceGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.adviceCard {
+  background: linear-gradient(135deg, var(--gray-light) 0%, var(--white) 100%);
+}
+
+.adviceCard h3 {
+  color: var(--primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.adviceCard ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.adviceCard li {
+  padding: var(--spacing-sm) 0;
+  color: var(--text);
+  font-size: var(--font-size-sm);
+  position: relative;
+  padding-left: var(--spacing-lg);
+}
+
+.adviceCard li:before {
+  content: "🌸";
+  position: absolute;
+  left: 0;
+}
+
+/* Recommendations */
+.recommendationsSection {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.recommendationCard {
+  background: linear-gradient(
+    135deg,
+    var(--light-pink) 0%,
+    var(--soft-purple) 100%
+  );
+  color: var(--text);
+}
+
+.recommendationCard h3 {
+  color: var(--primary);
+}
+
+.recommendationCard p {
+  margin-bottom: var(--spacing-md);
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: var(--spacing-lg);
+  justify-content: center;
+  margin-top: var(--spacing-2xl);
+  flex-wrap: wrap;
+}
+
+.actions button {
+  min-width: 200px;
+}
+
+/* Responsividade - Mobile First */
+
+/* Mobile (320px - 480px) */
+@media (max-width: 480px) {
+  .results {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  .header {
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .header h1 {
+    font-size: 1.5rem;
+  }
+
+  .header p {
+    font-size: 0.9375rem;
+  }
+
+  .emoji {
+    font-size: 60px;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .skinTypeCard {
+    padding: var(--spacing-md);
+  }
+
+  .skinTypeCard h2 {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .concerns {
+    margin-top: var(--spacing-md);
+  }
+
+  .concerns p {
+    font-size: 0.9375rem;
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .concernsList {
+    gap: var(--spacing-sm);
+  }
+
+  .concernBadge {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: 0.75rem;
+  }
+
+  .routineSection {
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .routineTitle {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .stepsGrid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .step {
+    padding: var(--spacing-md);
+  }
+
+  .stepNumber {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+    top: -18px;
+  }
+
+  .step h3 {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .step p {
+    font-size: 0.875rem;
+  }
+
+  .stepTip {
+    padding: var(--spacing-md);
+    font-size: 0.8125rem;
+  }
+
+  .adviceGrid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .adviceCard {
+    padding: var(--spacing-md);
+  }
+
+  .adviceCard h3 {
+    font-size: 1rem;
+  }
+
+  .adviceCard p {
+    font-size: 0.875rem;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .actions button {
+    width: 100%;
+    min-width: unset;
+  }
+}
+
+/* Tablet (481px - 1024px) */
+@media (min-width: 481px) and (max-width: 1024px) {
+  .results {
+    padding: var(--spacing-xl) var(--spacing-lg);
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .header p {
+    font-size: 1rem;
+  }
+
+  .emoji {
+    font-size: 70px;
+  }
+
+  .skinTypeCard h2 {
+    font-size: 1.5rem;
+  }
+
+  .routineTitle {
+    font-size: 1.5rem;
+  }
+
+  .stepsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+  }
+
+  .adviceGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+
+  .actions button {
+    flex: 1;
+    min-width: 150px;
+  }
+}
+
+/* Desktop (1025px+) */
+@media (min-width: 1025px) {
+  .results {
+    padding: var(--spacing-xl) var(--spacing-lg);
+  }
+
+  .header h1 {
+    font-size: 2.5rem;
+  }
+
+  .emoji {
+    font-size: 80px;
+  }
+
+  .skinTypeCard h2 {
+    font-size: 1.75rem;
+  }
+
+  .routineTitle {
+    font-size: 1.75rem;
+  }
+
+  .stepsGrid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+
+  .actions button {
+    min-width: 200px;
+  }
+}
